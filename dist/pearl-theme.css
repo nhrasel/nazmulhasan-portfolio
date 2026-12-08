@@ -169,3 +169,5 @@ body .signature-media-mark>span {color:var(--muted)}
  body .signature-portrait:before,body .signature-portrait:after {display:none}
  body :is(.button,.metric-tile,.contact-social) {border:1px solid ButtonText}
 }
+/* Override the legacy About heading colour without changing its typography. */
+body .about h2 {color:var(--ink)}
