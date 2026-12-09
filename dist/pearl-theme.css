@@ -171,3 +171,11 @@ body .signature-media-mark>span {color:var(--muted)}
 }
 /* Override the legacy About heading colour without changing its typography. */
 body .about h2 {color:var(--ink)}
+
+/* Keep Media section links readable for mouse and keyboard interaction. */
+body .media-jump-links a:hover,
+body .media-jump-links a:focus-visible {
+ background:var(--ink);
+ color:#fff;
+ border-color:var(--ink);
+}
