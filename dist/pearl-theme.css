@@ -1,0 +1,181 @@
+/* Pearl / silver theme, inspired by the supplied reference video.
+   Presentation only: keep original content, assets, layout and interactions. */
+:root {
+  color-scheme: light;
+  --paper: #eceeef;
+  --ink: #202326;
+  --muted: #545b61;
+  --line: #cbd0d4;
+  --coral: #3e464d;
+  --green: #e2e5e7;
+  --surface: #eceeef;
+  --raised: #f1f3f4;
+  --soft-shadow: 8px 8px 22px #b9bfc66b, -8px -8px 22px #ffffffd9;
+  --inset-shadow: inset 4px 4px 10px #b9bfc675, inset -4px -4px 10px #ffffffd9;
+}
+body {background:var(--paper);color:var(--ink)}
+::selection {background:#30373d;color:#fff}
+body h1,body h2,body h3,body h4 {color:var(--ink)}
+body h1 em,body h2 em,body em {color:var(--muted)}
+body .eyebrow,body .card-index {color:var(--muted)}
+body .signature-name,body .signature-name>span,body .footer-name,body .footer-name span {color:var(--ink)}
+body .new-header {background:#eceeefeF;border-color:#ffffffb3;box-shadow:5px 5px 18px #b9bfc65c,-5px -5px 18px #fff9}
+body .new-header nav a {color:var(--muted)}
+body .new-header nav a[aria-current] {color:var(--ink);text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:1px}
+body .new-header nav a:hover {color:var(--ink)}
+body .new-header nav a:last-child,body .button.primary {
+ background:#202326;color:#fff;border:1px solid #202326;box-shadow:0 5px 10px #20232626,inset 0 1px 0 #ffffff30;
+}
+body .new-header nav a:last-child:hover,body .button.primary:hover {background:#394148;color:#fff}
+body .button.secondary,body .next-step-actions .resume-download,body .menu-toggle,
+body .timeline-controls button,body .direct-contact-grid button,
+body .event-gallery-controls button,body .product-controls button,
+body .video-browser-controls button,body .media-jump-links a {
+ background:var(--surface);color:var(--ink);border-color:var(--line);box-shadow:4px 4px 10px #b9bfc659,-4px -4px 10px #fff9;
+}
+body .button,body .media-jump-links a {transition:transform .2s ease,box-shadow .2s ease,background .2s ease}
+body .button:hover,body .media-jump-links a:hover {transform:translateY(-2px)}
+body .text-link,body .capability-grid a {color:var(--ink);border-color:#8b939a}
+body .text-link:hover {color:#000;border-color:#202326}
+body :is(a,button,input,textarea,summary):focus-visible {outline:2px solid #3e464d;outline-offset:5px}
+body .signature-hero:before {
+ top:25px;left:0;width:100%;height:690px;
+ background:radial-gradient(ellipse at 50% 32%,#fff9,transparent 66%);
+}
+body .signature-hero h1 span,body .contact-hero h1 span {color:#626b73}
+body .signature-intro,body .signature-detail,body .signature-card p:not(.eyebrow),
+body .signature-work p,body .signature-about p:not(.eyebrow),body .signature-media p:not(.eyebrow),
+body .page-intro>p:last-child,body .section-heading>p {color:var(--muted)}
+body .signature-detail strong {color:var(--ink);font-weight:600}
+body .signature-portrait {background:radial-gradient(ellipse at 50% 70%,#fff,transparent 68%);border-color:var(--line)}
+/* Quiet embossed rings echo the reference without adding motion or obscuring the portrait. */
+body .signature-portrait:before,body .signature-portrait:after {
+ content:'';position:absolute;inset:20% -12% 4%;border-radius:50%;z-index:-1;pointer-events:none;
+ border:1px solid #ffffffb3;box-shadow:7px 7px 14px #b9bfc66b,-7px -7px 14px #fff;
+}
+body .signature-portrait:after {inset:14% -20% -2%;opacity:.55}
+body .signature-portrait figcaption,body .signature-portrait small {color:var(--muted)}
+body .signature-statement p {color:#60686e}
+body .signature-statement span {color:var(--ink)}
+body .signature-card,body .signature-work>a,body .capability-grid article,
+body .signature-media,body .operations-cards>li,body .values-grid>article,
+body .solution-grid>article,body .operations-case,body .skills-scan,
+body .career-at-glance,body .media-resource,body .direct-contact-grid>div,
+body .selected-training,body .appearance-card,body .press-card,
+body .work-event-promo,body .case-facts,body .career-details,
+body .contact-social,body .placeholder,body .plain-summary {
+ background:var(--surface);color:var(--ink);border-color:#d6dade;box-shadow:var(--soft-shadow);
+}
+body .institution-mark {background:#f9fafa;box-shadow:var(--inset-shadow)}
+body .company-logo-grid>a>span:last-child,body .signature-brands small {color:var(--muted)}
+body .signature-number,body .metric-tile>strong,body .career-metric strong,body .result-grid article>strong {color:var(--ink)}
+body .metric-tile {background:var(--surface);border-color:#d2d7db;box-shadow:var(--inset-shadow)}
+body .metric-tile.metric-years {background:transparent;border-color:transparent;box-shadow:none}
+body .metric-tile>span:last-child,body .career-metric span,body .career-at-glance>p {color:var(--muted)}
+body .metric-tile:hover,body .metric-tile:focus-visible {border-color:#8b939a;box-shadow:var(--soft-shadow)}
+body .signature-work small,body .capability-top,body .capability-grid article>span,
+body .resource-mark,body .media-resource>span:last-child,body .direct-contact-grid h3 {color:var(--muted)}
+body .operations-cards p,body .values-grid p,body .solution-grid p,body .capability-grid p,
+body .commercial-spotlight p:not(.eyebrow),body .operations-case-head p:last-child,
+body .case-three p:not(.eyebrow),body .case-three li,body .operations-flow p,
+body .diagram-note,body .reporting-scope dd,body .operations-related p:not(.eyebrow),
+body .media-resource p:not(.eyebrow) {color:var(--muted)}
+body .operations-cards strong,body .solution-grid strong,body .skills-scan ul {color:var(--ink)}
+body .commercial-orbit span,body .operations-flow li,body .resource-mark,body .press-monogram {
+ background:var(--raised);border-color:var(--line);box-shadow:var(--inset-shadow);color:var(--ink);
+}
+body .operations-flow li>span,body .operations-flow li:not(:last-child):after,
+body .reporting-scope dt,body .skills-scan li::marker {color:var(--muted)}
+body .commercial-orbit span:before,body .career-milestone:before {background:#707a82}
+body .signature-work .flagship-project {border-color:#bbc2c8}
+body .signature-work img,body .flagship-work>.flagship-project>img,body .new-project-image,
+body .slider-stage,body .website-image,body .campaign-creative,body .doc-hero,
+body .appearance-image,body .event-gallery>.appearance-image,body .press-card>.appearance-image {background:#f7f8f9;border-color:var(--line)}
+body .new-project-image,body .slider-stage,body .website-image,body .doc-hero {box-shadow:var(--inset-shadow)}
+body .new-project-copy h3,body .slider-details h3 {color:var(--ink)}
+body .new-project-copy p,body .new-project-copy>span,body .slider-details p,body .slider-count,
+body .website-copy p,body .website-context,body .video-features p,body .video-features article>p {color:var(--muted)}
+body .website-tags span,body .field-labels span,body .placeholder-badge {background:var(--raised);border-color:var(--line);color:var(--muted)}
+body .work-tabs button,body .launch-filters button,body .playlist-picker button,body .filters button {
+ background:var(--surface);border-color:#a9b1b8;color:var(--ink);
+}
+body .work-tabs .active,body .launch-filters .active,body .playlist-picker .active,body .filters .active {
+ background:var(--ink);border-color:var(--ink);color:#fff;box-shadow:0 4px 8px #20232626;
+}
+body .slider-thumb,body .event-gallery-thumbs button,body .video-thumb {background:var(--raised);border-color:var(--line);color:var(--ink)}
+body .slider-thumb.selected,body .event-gallery-thumbs button[aria-pressed=true],body .media-switcher button.active {border-color:#3e464d}
+body .about p,body .skill-detail p,body .reading-width,body .about-photo figcaption,
+body .selected-training p,body .selected-training .training-provider,body .timeline-controls p,
+body .career-milestone p,body .career-source-note,body .career-company-band>span:not(.institution-mark),
+body .scope-note,body .result-grid p,body .outcome-narrative p,body .plain-summary p,body .placeholder p,
+body .training-list span,body .missing-detail,body .content-checklist p {color:var(--muted)}
+body .education strong,body .education-institution strong,body .career-milestone h3 {color:var(--ink)}
+body .milestone-date,body .training-year {color:#46515a!important}
+body .career-company-band,body .current-company .career-company-band {background:var(--raised)!important;border-color:var(--line)}
+body .current-company .career-company-band h3 {color:var(--ink)!important}
+body .career-details summary:hover {background:#dde2e5!important}
+body .career-details summary .timeline-toggle {color:var(--ink)}
+body .interactive-timeline .career-stop {background:#353e45;color:#fff;border-color:var(--paper)}
+body .career-details .career-milestone:before {background:#707a82}
+body .result-grid article {background:var(--surface);border-color:#a7b0b7;box-shadow:var(--soft-shadow)}
+body .appearance-copy p:not(.eyebrow),body .event-case-intro p:not(.eyebrow),
+body .event-photo-count,body .corporate-event-grid p,body .work-event-promo p:not(.eyebrow),
+body .press-description,body .press-meta,body .press-context p,body .press-image-note {color:var(--muted)}
+body .appearance-copy .appearance-meta {color:var(--muted)!important}
+body .event-role strong {color:var(--muted)}
+body .contact-lead,body .contact-social small,body .form-privacy,body #copy-contact-status {color:var(--muted)}
+body .contact-social:hover {border-color:#858f98}
+body .contact-form-section {background:#e4e8eb;border-color:var(--line)}
+body .contact-form input:not([type=hidden]),body .contact-form textarea {
+ background:var(--surface);color:var(--ink);border-color:#929da6;border-radius:14px;box-shadow:var(--inset-shadow);
+}
+body .contact-form input::placeholder,body .contact-form textarea::placeholder {color:var(--muted);opacity:1}
+body .new-footer {background:#e4e8eb;color:var(--ink);border-color:var(--line)}
+body .new-footer p,body .new-footer .wrap>div:last-child>span {color:var(--muted)}
+/* Neutral rules keep the existing geometry, including responsive borders. */
+body .home-section+.home-section,body .page-intro,body .next-step,body .compact-cta,
+body .education,body .education-institution,body .tools,body .training-list article,
+body .career-at-glance>p,body .interactive-timeline:before,body .career-details .career-roles,
+body .operations-case-head,body .operations-map,body .commercial-orbit,body .operations-related,
+body .reporting-scope dl>div,body .case-three section+section,body .website-project,
+body .case-meta,body .case-intro,body .case-summary,body .psr-solutions,body .psr-results,
+body .event-case,body .event-role,body .press-publisher,body .press-context,
+body .appearance-organizer,body .content-checklist li {border-color:var(--line)}
+body dialog,body #speaker-photo-dialog,body .interview-dialog {background:var(--paper);color:var(--ink);border-color:var(--line)}
+body .dialog-body p,body .dialog-body li,body #speaker-photo-caption,body #speaker-photo-original {color:var(--muted)}
+body .close-dialog,body .speaker-photo-close {background:var(--raised);color:var(--ink);border-color:#9ca5ad!important;box-shadow:var(--soft-shadow)}
+body .close-dialog:hover,body .speaker-photo-close:hover {background:#d7dde1}
+body dialog::backdrop,body #speaker-photo-dialog::backdrop {background:#20262cb3}
+body .nav-scrim {background:#20262c80}
+/* Photo overlays stay dark for readable text over original, unaltered imagery. */
+body .signature-photo>span,body .working-banner figcaption,body .contact-hero figcaption,
+body .thumbnail-caption {background:#202326e6;color:#fff}
+body .interview-poster {background:#202326;color:#fff;border-color:var(--line)}
+body .interview-caption strong,body .interview-caption small {color:#fff}
+body .interview-poster:hover .interview-play,body .geeky-video-thumbnail:hover .thumbnail-play {background:#3e464d}
+body .signature-media-mark>p {color:var(--ink)!important}
+body .signature-media-mark>span {color:var(--muted)}
+@media(max-width:760px) {
+ body .new-header #nav {background:var(--paper);border-color:var(--line);box-shadow:0 18px 35px #29343e30}
+ body .new-header #nav a[aria-current]:not(:last-child) {background:#dde2e5}
+ body .signature-portrait:before {inset:24% -2% 5%}
+ body .signature-portrait:after {inset:18% -5% 0}
+}
+@media(prefers-reduced-motion:reduce) {
+ body .button,body .media-jump-links a {transition:none}
+ body .button:hover,body .media-jump-links a:hover {transform:none}
+}
+@media(forced-colors:active) {
+ body .signature-portrait:before,body .signature-portrait:after {display:none}
+ body :is(.button,.metric-tile,.contact-social) {border:1px solid ButtonText}
+}
+/* Override the legacy About heading colour without changing its typography. */
+body .about h2 {color:var(--ink)}
+
+/* Keep Media section links readable for mouse and keyboard interaction. */
+body .media-jump-links a:hover,
+body .media-jump-links a:focus-visible {
+ background:var(--ink);
+ color:#fff;
+ border-color:var(--ink);
+}
